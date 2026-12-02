@@ -1,0 +1,524 @@
+{
+  "common": {
+    "logo": "/image.png",
+    "siteNamePrimary": "TaxPro",
+    "siteNameAccent": "Tax & Financial Partner",
+    "tagline": "Expert Tax Advice & Compliance",
+    "phone": "+1 000 000 000",
+    "email": "info@xyz.com",
+    "address": "8708 Technology Forest Pl Suite 125 - G, The Woodlands, TX 77381",
+    "poweredBy": {
+      "label": "Lestow",
+      "href": "https://lestow.com"
+    },
+    "socialLinks": [
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "href": "https://linkedin.com"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com"
+      }
+    ]
+  },
+  "categories": {
+    "TaxConsulting": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "TaxNavbar1",
+            "Footer": "TaxFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Hero", "component": "TaxHero1" },
+                { "key": "About", "component": "TaxAbout1" },
+                { "key": "StatsCounter", "component": "TaxStats1" },
+                { "key": "Services", "component": "TaxServices1" },
+                { "key": "WhyChooseUs", "component": "TaxWhyChoose1" },
+                { "key": "Testimonials", "component": "TaxTestimonials1" },
+                { "key": "Blog", "component": "TaxBlog1" },
+                { "key": "FAQ", "component": "TaxFAQ1" },
+                { "key": "Contact", "component": "TaxContact1" }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "Header": {
+          "variants": {
+            "TaxNavbar1": {
+              "logo": "/image.png",
+              "logoAlt": "TaxPro",
+              "srText": "TaxPro Tax & Financial Partner",
+              "homeHref": "#home",
+              "menuAriaLabel": "Toggle Menu",
+              "callSubtext": "Talk to Our Experts",
+              "navLinks": [
+                { "id": "home", "label": "HOME", "href": "#home" },
+                { "id": "about", "label": "ABOUT US", "href": "#about" },
+                { "id": "services", "label": "SERVICES", "href": "#services" },
+                { "id": "why-us", "label": "WHY CHOOSE US", "href": "#why-us" },
+                { "id": "testimonials", "label": "TESTIMONIALS", "href": "#testimonials" },
+                { "id": "blog", "label": "BLOG", "href": "#blog" },
+                { "id": "faq", "label": "FAQS", "href": "#faq" }
+              ],
+              "ctaButton": {
+                "id": "contact",
+                "label": "CONTACT US",
+                "href": "#contact"
+              }
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "TaxHero1": {
+              "sectionId": "home",
+              "headlineLine1": "Maximize Your Growth",
+              "headlineLine2": "with",
+              "headlineHighlight": "Expert Tax Advice",
+              "headlineLine3": "& Compliance",
+              "subheadline": "Simplify your tax journey with our reliable, strategic and transparent financial consulting services tailored for individuals and businesses.",
+              "image": "/hero.webp",
+              "imageAlt": "Expert tax consulting professionals reviewing financial documents",
+              "primaryCta": {
+                "label": "EXPLORE SERVICES",
+                "href": "#services"
+              }
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "TaxAbout1": {
+              "sectionId": "about",
+              "eyebrow": "About Us",
+              "headingStart": "Maximize your potential with",
+              "headingHighlight": "expert consultation.",
+              "highlightBoxText": "We provide end-to-end tax and financial consulting services to individuals, professionals and businesses. Our goal is to simplify your tax journey with accurate guidance, strategic planning and complete compliance support.",
+              "description": "With years of experience, our team brings deep industry knowledge and practical insights to help you make better financial decisions. We are committed to delivering tangible results and measurable outcomes for our clients through a transparent, reliable and client-focused approach.",
+              "images": {
+                "top": "/a3.webp",
+                "bottomLeft": "/a1.webp",
+                "bottomRight": "/a2.webp"
+              },
+              "features": [
+                {
+                  "id": "feat-1",
+                  "title": "Experienced",
+                  "subtitle": "Tax Professionals",
+                  "icon": "users"
+                },
+                {
+                  "id": "feat-2",
+                  "title": "Transparent",
+                  "subtitle": "Pricing",
+                  "icon": "shield"
+                },
+                {
+                  "id": "feat-3",
+                  "title": "Personalized",
+                  "subtitle": "Consultation",
+                  "icon": "fileCheck"
+                },
+                {
+                  "id": "feat-4",
+                  "title": "Complete",
+                  "subtitle": "Compliance Support",
+                  "icon": "trendingUp"
+                }
+              ]
+            }
+          }
+        },
+        "StatsCounter": {
+          "variants": {
+            "TaxStats1": {
+              "items": [
+                { "id": "stat-1", "value": "150k", "label": "Projects Done", "icon": "coins" },
+                { "id": "stat-2", "value": "25K", "label": "Happy Clients", "icon": "thumbsUp" },
+                { "id": "stat-3", "value": "120+", "label": "Experts Staff", "icon": "headset" },
+                { "id": "stat-4", "value": "50+", "label": "Win Awards", "icon": "trophy" }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "TaxServices1": {
+              "sectionId": "services",
+              "eyebrow": "OUR SERVICES",
+              "headingStart": "Tax & Advisory",
+              "headingHighlight": "Solutions",
+              "description": "We offer structured tax planning, compliance audits, and proactive financial advisory designed to protect and scale your assets.",
+              "items": [
+                {
+                  "id": "tax-consulting",
+                  "name": "Tax Consulting",
+                  "image": "/p1.webp",
+                  "heading": "Strategic Tax Consulting",
+                  "desc1": "Minimize liabilities and optimize tax efficiency legally with tailored advisory.",
+                  "desc2": "We evaluate personal and business income streams to structure smart deductions.",
+                  "keyBenefits": [
+                    "Income tax return (ITR) optimization",
+                    "Advance tax calculation and scheduling",
+                    "Notice resolution and defense support",
+                    "Year-round compliance tracking"
+                  ]
+                },
+                {
+                  "id": "financial-planning",
+                  "name": "Financial Planning",
+                  "image": "/t4.webp",
+                  "heading": "Comprehensive Financial Planning",
+                  "desc1": "Align investments, wealth building, and retirement planning for lifelong stability.",
+                  "desc2": "Data-driven budgeting and cash-flow models tailored to your life goals.",
+                  "keyBenefits": [
+                    "Customized wealth accumulation plans",
+                    "Risk management and portfolio audit",
+                    "Retirement and estate planning",
+                    "Tax-efficient investment allocation"
+                  ]
+                },
+                {
+                  "id": "business-advisory",
+                  "name": "Business Advisory",
+                  "image": "/a3.webp",
+                  "heading": "Growth-Focused Business Advisory",
+                  "desc1": "Strategic insights to help startups and enterprises streamline operations and scale.",
+                  "desc2": "From financial modeling to investor decks, we ensure commercial readiness.",
+                  "keyBenefits": [
+                    "Business entity selection & setup",
+                    "Cash flow & working capital analysis",
+                    "Mergers, acquisitions & valuations",
+                    "Management accounting & KPI tracking"
+                  ]
+                },
+                {
+                  "id": "gst-compliance",
+                  "name": "GST & Compliance",
+                  "image": "/a2.webp",
+                  "heading": "End-to-End GST Solutions",
+                  "desc1": "Hassle-free GST registrations, reconciliations, and on-time return filings.",
+                  "desc2": "Eliminate input tax credit leakages and avoid costly compliance notices.",
+                  "keyBenefits": [
+                    "GSTR-1, 3B, 9 & 9C return filing",
+                    "Input tax credit (ITC) reconciliation",
+                    "E-way bill & e-invoicing implementation",
+                    "Audit assistance and notice reply"
+                  ]
+                },
+                {
+                  "id": "itr-filing",
+                  "name": "ITR Filing",
+                  "image": "/hero.webp",
+                  "heading": "Accurate Income Tax Filing",
+                  "desc1": "Error-free filing for salaried employees, professionals, and high net-worth individuals.",
+                  "desc2": "Full claim verification of 80C, 80D, home loan deductions, and capital gains.",
+                  "keyBenefits": [
+                    "Capital gains tax computation",
+                    "Foreign asset & income disclosure",
+                    "Fast refund processing support",
+                    "Revised & belated return support"
+                  ]
+                },
+                {
+                  "id": "corporate-tax",
+                  "name": "Corporate Tax",
+                  "image": "/a1.webp",
+                  "heading": "Corporate Tax & Audit Defense",
+                  "desc1": "Holistic corporate tax structure for Private Limited, LLP, and multinational firms.",
+                  "desc2": "Ensuring corporate governance, transfer pricing defense, and statutory tax audit compliance.",
+                  "keyBenefits": [
+                    "Corporate tax planning & computation",
+                    "Transfer pricing documentation",
+                    "Statutory tax audit assistance",
+                    "TDS/TCS returns and quarterly filing"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "TaxWhyChoose1": {
+              "sectionId": "why-us",
+              "eyebrow": "Why Choose Us",
+              "headingLine1": "We Understand that",
+              "headingLine2": "Every Business",
+              "headingHighlight": "is Unique",
+              "desc1": "We take the time to understand your business, financial goals, and challenges to provide personalized tax and financial solutions.",
+              "desc2": "Our experienced team combines industry expertise with practical insights to help you stay compliant, reduce tax liabilities, and achieve long-term financial growth.",
+              "centerImage": "/a1.webp",
+              "centerImageAlt": "Business Consultation Discussion",
+              "steps": [
+                {
+                  "id": "step-1",
+                  "step": "01",
+                  "title": "Understand Your Goals",
+                  "desc": "We start by understanding your financial goals, business structure and unique challenges to create the right strategy for you.",
+                  "icon": "fileSearch"
+                },
+                {
+                  "id": "step-2",
+                  "step": "02",
+                  "title": "Strategic Analysis",
+                  "desc": "Our experts analyze your financial data, industry trends and compliance requirements to identify the best opportunities for growth.",
+                  "icon": "barChart"
+                },
+                {
+                  "id": "step-3",
+                  "step": "03",
+                  "title": "Deliver Results",
+                  "desc": "We implement tailored solutions to minimize tax liability, ensure compliance and help you achieve long-term financial success.",
+                  "icon": "award"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "TaxTestimonials1": {
+              "sectionId": "testimonials",
+              "eyebrow": "Our Clients Feedback",
+              "headingStart": "What Our Clients",
+              "headingHighlight": "Say About Us",
+              "description": "Trusted by individuals and businesses for reliable tax and financial consulting solutions.",
+              "items": [
+                {
+                  "id": "test-1",
+                  "quote": "The team at TaxPro made our GST registration and filing process so simple and stress-free. Their guidance and support have been excellent. Highly recommended for any business looking for professional tax services.",
+                  "author": "Rahul Mehta",
+                  "role": "Founder, Mehta Traders",
+                  "avatar": "/t1.webp",
+                  "rating": 5
+                },
+                {
+                  "id": "test-2",
+                  "quote": "Professional, knowledgeable and always available for support. TaxPro helped us with tax planning and saved significant costs. Their team understands business needs and provides practical solutions.",
+                  "author": "Priya Sharma",
+                  "role": "Director, Sharma Enterprises",
+                  "avatar": "/t2.webp",
+                  "rating": 5
+                },
+                {
+                  "id": "test-3",
+                  "quote": "Excellent service and timely support. They handled our ITR filing and business compliance smoothly. The team is professional, responsive and truly cares about their clients.",
+                  "author": "Amit Verma",
+                  "role": "CEO, Verma Solutions",
+                  "avatar": "/t1.webp",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "TaxBlog1": {
+              "sectionId": "blog",
+              "eyebrow": "Our Blog",
+              "headingStart": "Latest Insights &",
+              "headingHighlight": "Tax Updates",
+              "description": "Stay informed with expert insights, tips and the latest updates on tax, finance and compliance to help you make better financial decisions.",
+              "posts": [
+                {
+                  "id": "blog-1",
+                  "dateDay": "20",
+                  "dateMonth": "May",
+                  "image": "/a1.webp",
+                  "author": "Rahul Mehta",
+                  "title": "Income Tax Slabs 2026: Key Changes and What They Mean for You",
+                  "description": "Understand the latest income tax slab changes and how they impact your tax planning and annual savings."
+                },
+                {
+                  "id": "blog-2",
+                  "dateDay": "25",
+                  "dateMonth": "May",
+                  "image": "/a3.webp",
+                  "author": "Priya Sharma",
+                  "title": "GST Return Filing: A Complete Guide for Businesses",
+                  "description": "Learn the step-by-step process, important dates and key documents required for error-free GST return filing."
+                },
+                {
+                  "id": "blog-3",
+                  "dateDay": "28",
+                  "dateMonth": "May",
+                  "image": "/a2.webp",
+                  "author": "Amit Verma",
+                  "title": "Top Tax-Saving Investment Options for Professionals",
+                  "description": "Discover the best tax-saving investment options under Section 80C and other provisions to maximize your savings."
+                },
+                {
+                  "id": "blog-4",
+                  "dateDay": "02",
+                  "dateMonth": "Jun",
+                  "image": "/p1.webp",
+                  "author": "Neha Kapoor",
+                  "title": "How to Maintain Clean Accounting Ledgers for Startups",
+                  "description": "Crucial strategies for keeping compliant books, handling daily expenses, and preparing for future investor rounds."
+                },
+                {
+                  "id": "blog-5",
+                  "dateDay": "08",
+                  "dateMonth": "Jun",
+                  "image": "/hero.webp",
+                  "author": "Vikram Rathore",
+                  "title": "Company Registration: Step-by-Step Incorporation Checklist",
+                  "description": "Everything you need to know about MCA compliance, DIN issuance, and choosing between LLP and Private Limited."
+                },
+                {
+                  "id": "blog-6",
+                  "dateDay": "14",
+                  "dateMonth": "Jun",
+                  "image": "/a1.webp",
+                  "author": "Ananya Iyer",
+                  "title": "Navigating Corporate Tax Compliances Without Penalties",
+                  "description": "Essential tax audit guidelines, advance tax calendars, and notice management protocols for growing businesses."
+                }
+              ]
+            }
+          }
+        },
+        "FAQ": {
+          "variants": {
+            "TaxFAQ1": {
+              "sectionId": "faq",
+              "eyebrow": "FAQ",
+              "headingStart": "Popular",
+              "headingHighlight": "Questions",
+              "description": "Find answers to common questions about our tax consulting services, process, and how we can help you with your financial needs.",
+              "sidebarImage": "/t2.webp",
+              "sidebarImageAlt": "Tax Consulting Expert",
+              "items": [
+                {
+                  "id": "01",
+                  "question": "What is tax consulting?",
+                  "answer": "Tax consulting involves professional advice and guidance to help individuals and businesses manage their tax obligations, reduce tax liabilities, and stay compliant with the latest tax laws and regulations."
+                },
+                {
+                  "id": "02",
+                  "question": "Who can benefit from tax consulting services?",
+                  "answer": "Any individual, freelancer, startup founder, or enterprise looking to legally optimize taxes, file error-free ITR/GST returns, and avoid penalties can benefit significantly."
+                },
+                {
+                  "id": "03",
+                  "question": "How can tax consulting help reduce my tax liability?",
+                  "answer": "By identifying all legitimate deductions under the Income Tax Act, restructuring salaries or expenses, and planning eligible investments before the financial year ends."
+                },
+                {
+                  "id": "04",
+                  "question": "Do you help with GST registration and filing?",
+                  "answer": "Yes, we provide end-to-end GST support, from fresh registrations to regular monthly and quarterly return filings and Input Tax Credit reconciliation."
+                },
+                {
+                  "id": "05",
+                  "question": "What documents are required for tax consulting?",
+                  "answer": "Typically PAN, Form 16/16A, bank statements, previous year ITR copies, and investment proof certificates."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "TaxContact1": {
+              "sectionId": "contact",
+              "eyebrow": "Contact Us",
+              "headingLine1": "Get In Touch",
+              "headingLine2": "With Our",
+              "headingHighlight": "Experts",
+              "description": "Have questions about tax planning, GST, ITR filing or business advisory? Reach out to us and we will get back to you within 30 minutes.",
+              "details": [
+                {
+                  "icon": "phone",
+                  "label": "Call or Text",
+                  "text": "+1 000 000 000",
+                  "href": "tel:+1000000000"
+                },
+                {
+                  "icon": "mail",
+                  "label": "Email Us",
+                  "text": "info@xyz.com",
+                  "href": "mailto:info@xyz.com"
+                },
+                {
+                  "icon": "mapPin",
+                  "label": "Our Office",
+                  "text": "8708 Technology Forest Pl Suite 125 - G, The Woodlands, TX 77381"
+                }
+              ],
+              "mapLocation": {
+                "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.6118939768!2d-95.53597652701037!3d30.165819777550868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864736bfa5a9757f%3A0xe5c9941a547fae32!2sThe%20Woodlands%2C%20TX!5e0!3m2!1sen!2sus!4v1716500000000!5m2!1sen!2sus",
+                "label": "Our Location Map"
+              },
+              "form": {
+                "heading": "Send Us a Message",
+                "subheading": "Fill out the form below and our team will get back to you shortly.",
+                "nameLabel": "Full Name *",
+                "namePlaceholder": "e.g. John Doe",
+                "emailLabel": "Email Address *",
+                "emailPlaceholder": "e.g. john@example.com",
+                "phoneLabel": "Phone Number",
+                "phonePlaceholder": "e.g. +1 234 567 890",
+                "serviceLabel": "Subject / Service",
+                "servicePlaceholder": "e.g. ITR Filing, Tax Advice",
+                "messageLabel": "Your Message *",
+                "messagePlaceholder": "Tell us about your requirements...",
+                "submitLabel": "SEND MESSAGE",
+                "successHeading": "Thank You!",
+                "successMessage": "Your message has been sent successfully. Our team will get back to you within 30 minutes."
+              }
+            }
+          }
+        },
+        "Footer": {
+          "variants": {
+            "TaxFooter1": {
+              "logo": "/taxpro-wlogo.png",
+              "logoAlt": "TaxPro",
+              "homeHref": "#home",
+              "description": "We provide end-to-end tax and financial consulting services to individuals, professionals and businesses. Our goal is to simplify your tax journey with accurate guidance, strategic planning and complete compliance support.",
+              "quickLinksHeading": "Quick Links",
+              "quickLinks": [
+                { "label": "Home", "href": "#home" },
+                { "label": "About Us", "href": "#about" },
+                { "label": "Services", "href": "#services" },
+                { "label": "Why Choose Us", "href": "#why-us" },
+                { "label": "Blog", "href": "#blog" },
+                { "label": "FAQs", "href": "#faq" },
+                { "label": "Contact Us", "href": "#contact" }
+              ],
+              "contactHeading": "Contact Info",
+              "socialIds": ["facebook", "instagram", "linkedin", "twitter"],
+              "copyright": "© 2026 TaxPro. All Rights Reserved.",
+              "poweredByPrefix": "Powered by",
+              "poweredBy": {
+                "label": "Lestow",
+                "href": "https://lestow.com"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
