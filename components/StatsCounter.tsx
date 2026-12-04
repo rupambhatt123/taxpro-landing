@@ -61,7 +61,7 @@ export default function StatsCounter() {
   const stats = websiteData.categories.TaxConsulting.sections.StatsCounter.variants.TaxStats1;
 
   return (
-    <section className="py-4 sm:py-5 bg-white">
+    <section className="py-2 sm:py-3 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-[#061B2E] rounded-2xl p-4 sm:p-5 lg:p-6 shadow-sm">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">

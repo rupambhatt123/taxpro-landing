@@ -15,7 +15,7 @@ export default function WhyChooseUs() {
   const content = websiteData.categories.TaxConsulting.sections.WhyChooseUs.variants.TaxWhyChoose1;
 
   return (
-    <section id={content.sectionId} className="w-full bg-white py-9 sm:py-11 lg:py-12">
+    <section id={content.sectionId} className="w-full bg-white py-6 sm:py-8 lg:py-9">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 lg:gap-7 items-center">
           <div className="lg:col-span-4 space-y-3">

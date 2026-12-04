@@ -320,7 +320,15 @@
                   "rating": 5
                 },
                 {
-                  "id": "test-3",
+  "id": "test-3",
+  "quote": "TaxPro streamlined our corporate tax audits and quarterly TDS filings with zero errors. Their proactive advice helped us claim legitimate deductions and stay ahead of every compliance deadline.",
+  "author": "Neha Kapoor",
+  "role": "Managing Partner, Kapoor & Co.",
+  "avatar": "/t2.webp",
+  "rating": 5
+},
+                {
+                  "id": "test-4",
                   "quote": "Excellent service and timely support. They handled our ITR filing and business compliance smoothly. The team is professional, responsive and truly cares about their clients.",
                   "author": "Amit Verma",
                   "role": "CEO, Verma Solutions",

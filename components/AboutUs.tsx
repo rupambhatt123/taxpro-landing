@@ -16,7 +16,7 @@ export default function AboutUs() {
   const about = websiteData.categories.TaxConsulting.sections.About.variants.TaxAbout1;
 
   return (
-    <section id={about.sectionId} className="py-10 sm:py-12 lg:py-14 bg-white">
+    <section id={about.sectionId} className="py-6 sm:py-8 lg:py-9 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 items-center">
           <div className="lg:col-span-6 space-y-3 sm:space-y-4">

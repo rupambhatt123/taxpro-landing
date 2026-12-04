@@ -14,7 +14,7 @@ export default function FAQSection() {
   const [openFaq, setOpenFaq] = useState<string>(items[0]?.id || "01");
 
   return (
-    <section id={faqContent.sectionId} className="py-8 sm:py-10 lg:py-12 bg-[#FBFDFA]">
+    <section id={faqContent.sectionId} className="py-6 sm:py-8 lg:py-9 bg-[#FBFDFA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-7">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E3F7EC] border border-[#00A859]/30 text-[#008A44] mb-2">

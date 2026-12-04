@@ -8,7 +8,7 @@ export default function HeroBanner() {
   const hero = websiteData.categories.TaxConsulting.sections.Hero.variants.TaxHero1;
 
   return (
-    <section id={hero.sectionId} className="w-full pt-4 sm:pt-6">
+    <section id={hero.sectionId} className="w-full pt-3 sm:pt-4 pb-2 sm:pb-3">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative bg-[#061B2E] rounded-2xl sm:rounded-3xl overflow-hidden min-h-[420px] sm:min-h-[460px] lg:min-h-[490px] flex flex-col lg:flex-row items-center px-5 sm:px-10 lg:px-12">
           <div className="relative z-20 w-full lg:w-[56%] pt-8 pb-4 sm:pt-10 sm:pb-5 lg:py-12">

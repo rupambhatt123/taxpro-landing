@@ -63,9 +63,9 @@ export default function Footer() {
   const activeSocials = common.socialLinks.filter((s) => footer.socialIds.includes(s.id));
 
   return (
-    <footer className="bg-[#061B2E] text-white pt-12 pb-7">
+    <footer className="bg-[#061B2E] text-white pt-10 pb-6">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-8 border-b border-white/10">
           <div className="md:col-span-5 space-y-4">
             <a href={footer.homeHref} className="inline-block">
               <div className="relative h-12 w-44 sm:h-14 sm:w-48">
@@ -121,11 +121,6 @@ export default function Footer() {
           <div className="md:col-span-4 space-y-4">
             <h3 className="text-base font-bold text-white mb-4">{footer.contactHeading}</h3>
 
-            <div className="flex items-start gap-3 text-gray-300 text-xs sm:text-sm">
-              <MapPin className="w-4 h-4 text-[#00A859] flex-shrink-0 mt-1" />
-              <span>{common.address}</span>
-            </div>
-
             <div className="flex items-center gap-3 text-gray-300 text-xs sm:text-sm">
               <Phone className="w-4 h-4 text-[#00A859] flex-shrink-0" />
               <a href={`tel:${common.phone.replace(/\s+/g, "")}`} className="hover:text-[#00A859]">
@@ -139,10 +134,15 @@ export default function Footer() {
                 {common.email}
               </a>
             </div>
+
+            <div className="flex items-start gap-3 text-gray-300 text-xs sm:text-sm">
+              <MapPin className="w-4 h-4 text-[#00A859] flex-shrink-0 mt-1" />
+              <span>{common.address}</span>
+            </div>
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
+        <div className="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
           <p>{footer.copyright}</p>
           <p>
             {footer.poweredByPrefix}{" "}

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2, ChevronDown } from "lucide-react";
 import rawData from "@/data/websiteData.json";
 import type { WebsiteData } from "@/types/website";
 
@@ -15,7 +15,7 @@ export default function ServicesSection() {
   const current = services.items.find((s) => s.id === activeSlug) || services.items[0];
 
   return (
-    <section id={services.sectionId} className="py-10 sm:py-12 lg:py-14 bg-[#FBFDFA]">
+    <section id={services.sectionId} className="py-6 sm:py-8 lg:py-9 bg-[#FBFDFA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-4xl mx-auto mb-6 sm:mb-8">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E3F7EC] border border-[#00A859]/30 text-[#008A44] mb-2.5">
@@ -31,7 +31,25 @@ export default function ServicesSection() {
           </p>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-2 sm:gap-2.5 mb-6 sm:mb-8">
+        <div className="md:hidden mb-5">
+          <div className="relative">
+            <select
+              value={current?.id || ""}
+              onChange={(e) => setActiveSlug(e.target.value)}
+              aria-label={services.eyebrow}
+              className="w-full appearance-none rounded-xl border border-[#00A859]/40 bg-white px-4 py-3 pr-10 text-sm font-bold text-[#0A1A2F] shadow-2xs focus:border-[#00A859] focus:outline-none cursor-pointer"
+            >
+              {services.items.map((item) => (
+                <option key={item.id} value={item.id}>
+                  {item.name}
+                </option>
+              ))}
+            </select>
+            <ChevronDown className="w-4 h-4 text-[#00A859] pointer-events-none absolute right-3.5 top-1/2 -translate-y-1/2" />
+          </div>
+        </div>
+
+        <div className="hidden md:flex flex-wrap justify-center gap-2.5 mb-8">
           {services.items.map((item) => {
             const isSelected = item.id === current.id;
             return (
@@ -39,7 +57,7 @@ export default function ServicesSection() {
                 key={item.id}
                 type="button"
                 onClick={() => setActiveSlug(item.id)}
-                className={`px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold transition cursor-pointer ${
+                className={`px-5 py-2.5 rounded-full text-sm font-bold transition cursor-pointer ${
                   isSelected
                     ? "bg-[#00A859] text-white shadow-sm"
                     : "bg-white text-[#0A1A2F] border border-gray-200 hover:border-[#00A859]"
